@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "name": "Phainon: Worldbearer + MineColonies War",
+  "version": "1.0.0",
+  "summary": "Phainon: Worldbearer (MineColonies Civilization Ages, Live AI Colonies & Wars, Hammer of Dawn, GDI Ion Cannon, RTS Map) for Minecraft 1.20.1 Forge.",
+  "minecraft": "1.20.1",
+  "loader": {
+    "type": "forge",
+    "version": "47.3.0"
+  },
+  "overrides": "overrides",
+  "mods": [
+    {
+      "path": "mods/minecolonies-1.20.1-1.1.1339-snapshot.jar",
+      "url": "https://ldtteam.jfrog.io/ldtteam/modding/com/ldtteam/minecolonies/1.20.1-1.1.1339-snapshot/minecolonies-1.20.1-1.1.1339-snapshot.jar",
+      "sha256": "5cd3b2f2f62b59faea6424b3b749c1c4d072736d81f95caa1411e4ea8e98fb8f"
+    },
+    {
+      "path": "mods/structurize-1.20.1-1.0.826.jar",
+      "url": "https://ldtteam.jfrog.io/ldtteam/modding/com/ldtteam/structurize/1.20.1-1.0.826/structurize-1.20.1-1.0.826.jar",
+      "sha256": "aae19e745ae3145fea9e18ddee3d0654b3a0943512afb3aa2963669e33c5399d"
+    },
+    {
+      "path": "mods/blockui-1.20.1-1.0.194.jar",
+      "url": "https://ldtteam.jfrog.io/ldtteam/modding/com/ldtteam/blockui/1.20.1-1.0.194/blockui-1.20.1-1.0.194.jar",
+      "sha256": "4197e503b18a0f03bd2e32b97ba5d0708049fc8f12053a976ab2e9c111522f04"
+    },
+    {
+      "path": "mods/domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar",
+      "url": "https://ldtteam.jfrog.io/ldtteam/modding/com/ldtteam/domum_ornamentum/1.20.1-1.0.304-snapshot/domum_ornamentum-1.20.1-1.0.304-snapshot-universal.jar",
+      "sha256": "3a5e8495da3acb3b331393d5131cef03068ee5df2164828e9c22a472f071455f"
+    },
+    {
+      "path": "mods/multipiston-1.20-1.2.43-RELEASE.jar",
+      "url": "https://ldtteam.jfrog.io/ldtteam/modding/com/ldtteam/multipiston/1.20-1.2.43-RELEASE/multipiston-1.20-1.2.43-RELEASE.jar",
+      "sha256": "3102eb9915591296d14e22992d0a7baa526161b6e92058c017425c0bff19efb6"
+    }
+  ]
+}
