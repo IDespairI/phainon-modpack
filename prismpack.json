@@ -1,7 +1,7 @@
 ﻿{
   "formatVersion": 1,
   "name": "Phainon: Worldbearer + MineColonies War",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "summary": "Phainon: Worldbearer (MineColonies Civilization Ages, Live AI Colonies & Wars, Hammer of Dawn, GDI Ion Cannon, RTS Map) for Minecraft 1.20.1 Forge.",
   "minecraft": "1.20.1",
   "loader": {
